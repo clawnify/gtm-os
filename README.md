@@ -10,6 +10,8 @@ An open-source bundle provided by [Clawnify.com](https://clawnify.com).
 
 [![Deploy to Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/gtm-os)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/gtm-os?utm_source=github&utm_medium=readme&utm_campaign=gtm-os): working internal apps you add to your workspace and adapt to your business.
+
 ## Why teams use GTM OS
 
 Outbound breaks in the gaps between tools: the list lives in one place, the
